@@ -1,0 +1,27 @@
+{
+  "domain": "ac_infinity_bluetooth",
+  "name": "AC Infinity Bluetooth",
+  "bluetooth": [
+    {
+      "connectable": true,
+      "manufacturer_id": 2306
+    }
+  ],
+  "codeowners": [
+    "@eiturner"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth_adapters"
+  ],
+  "documentation": "https://github.com/eiturner/ac-infinity-bluetooth",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/eiturner/ac-infinity-bluetooth/issues",
+  "loggers": [
+    "ac_infinity_ble"
+  ],
+  "requirements": [
+    "ac-infinity-ble==1.0.0"
+  ],
+  "version": "2.0.1"
+}
